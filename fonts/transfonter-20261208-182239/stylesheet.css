@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'IRANYekanWeb(FaNum)';
+    src: url('IRANYekanWebFaNum.eot');
+    src: url('IRANYekanWebFaNum.eot?#iefix') format('embedded-opentype'),
+        url('IRANYekanWebFaNum.woff2') format('woff2'),
+        url('IRANYekanWebFaNum.woff') format('woff'),
+        url('IRANYekanWebFaNum.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

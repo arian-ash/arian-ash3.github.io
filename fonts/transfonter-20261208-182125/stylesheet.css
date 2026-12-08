@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'fl-icons';
+    src: url('fl-icons.eot');
+    src: url('fl-icons.eot?#iefix') format('embedded-opentype'),
+        url('fl-icons.woff2') format('woff2'),
+        url('fl-icons.woff') format('woff'),
+        url('fl-icons.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
