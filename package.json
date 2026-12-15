@@ -1,21 +1,18 @@
 {
   "name": "arian-ash3.github.io",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/arian-ash/arian-ash3.github.io.git"
+  "devDependencies": {
+    "vite": "^8.4.3"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/arian-ash/arian-ash3.github.io/issues"
-  },
-  "homepage": "https://github.com/arian-ash/arian-ash3.github.io#readme"
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
 }
