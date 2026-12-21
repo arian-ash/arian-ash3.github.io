@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "IRANYekanWeb(FaNum)";
+  src: url("../fonts/IRANYekanWebFaNum-Bold.eot");
+  src:
+    url("../fonts/IRANYekanWebFaNum-Bold.eot") format("embedded-opentype"),
+    url("../fonts/IRANYekanWebFaNum-Bold.woff2") format("woff2"),
+    url("../fonts/IRANYekanWebFaNum-Bold.woff") format("woff"),
+    url("../fonts/IRANYekanWebFaNum-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanWeb(FaNum)";
+  src: url("../fonts/IRANYekanWebFaNum.eot");
+  src:
+    url("../fonts/IRANYekanWebFaNum.eot") format("embedded-opentype"),
+    url("../fonts/IRANYekanWebFaNum.woff2") format("woff2"),
+    url("../fonts/IRANYekanWebFaNum.woff") format("woff"),
+    url("../fonts/IRANYekanWebFaNum.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "fl-icons";
+  src: url("../fonts/fl-icons.eot");
+  src:
+    url("../fonts/fl-icons.eot") format("embedded-opentype"),
+    url("../fonts/fl-icons.woff2") format("woff2"),
+    url("../fonts/fl-icons.woff") format("woff"),
+    url("../fonts/fl-icons.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
