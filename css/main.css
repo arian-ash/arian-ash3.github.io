@@ -39,3 +39,10 @@
 }
 /* Nav */
 
+a{
+  font-family: IRANYekanWeb(FaNum);
+  font-size: 12.8px;
+  font-weight: bold;
+  width: 300px;
+  height: 40.47px;
+}

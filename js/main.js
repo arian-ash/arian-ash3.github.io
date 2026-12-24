@@ -1,4 +1,4 @@
-//Define and Save Sidebar button
+//Define and Save Nav Sidebar button
 let sideBarButton = document.querySelector(".sidebar-icon");
 let sidebarUl = document.querySelector(".sidebar-menu");
 let closeBtn = document.querySelector(".closeBtn")
