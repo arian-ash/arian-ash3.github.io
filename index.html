@@ -11,77 +11,83 @@
   <body class="body overflow-hidden fixed top-0 w-full">
     <!--Header Section-->
     <header class="header">
-      <div
-        class="nav fixed w-full h-[71px] z-[1001] border-b border-solid border-b-[#fcfcfc] shadow-[1px_1px_10px_rgba(0,0,0,0.15)]"
-      >
-        <!--ul header Section-->
-        <ul
-          class="list-none flex flex-row flex-nowrap justify-between h-full w-full max-w-[1170px] px-[15px] mx-auto items-center"
+      <nav>
+        <div
+          class="nav fixed w-full h-[71px] z-[1001] border-b border-solid border-b-[#fcfcfc] shadow-[1px_1px_10px_rgba(0,0,0,0.15)]"
         >
-          <!--Sidebar Menu Icon-->
-          <a class="sidebar-icon cursor-pointer" href="#" title="منو سایدبار"
-            ><img
-              class="w-[24.328px] h-[25px]"
-              src="images/list.svg"
-              alt="menu-list"
-          /></a>
+          <!--ul header Section-->
+          <ul
+            class="list-none flex flex-row flex-nowrap justify-between h-full w-full max-w-[1170px] px-[15px] mx-auto items-center"
+          >
+            <!--Sidebar Menu Icon-->
+            <a class="sidebar-icon cursor-pointer" href="#" title="منو سایدبار"
+              ><img
+                class="w-[24.328px] h-[25px]"
+                src="images/list.svg"
+                alt="menu-list"
+            /></a>
 
-          <!--Mft Logo-->
-          <a href="https://mftght.com/" title="مجتمع فنی تهران نمایندگی قیطریه"
-            ><img
-              class="w-[106px] h-[70px] max-[849px]:mx-auto max-w-[116px] max-h-[77px] block w-auto ml-[0.016px] cursor-pointer"
-              src="images/logo.png"
-              alt="logo"
-          /></a>
-          <!--Basket Icon-->
-          <div class="flex flex-row flex-nowrap justify-center align-center">
+            <!--Mft Logo-->
             <a
-              class="inline-block mx-[0.12em] min-w-[2.5em] px-[0.6em] ml-[1.536px] border border-solid border-[rgb(192,192,192)] rounded-full w-[32px] h-[32px] max-w-[32px] max-h-[32px] max-w-full hover:bg-[#a89809] cursor-pointer"
-              href="https://mftght.com/cart/"
-              title="اطلاعات دوره"
-            >
-              <img
-                class="w-[30px] h-[30px] text-center"
-                src="images/basket.svg"
-                alt="basket-img"
-              />
-            </a>
-          </div>
-        </ul>
-      </div>
-      <!--Sidebar Menu-->
-      <!--Default display:none;-->
-      <div
-        class="absolute z-1001 sidebar-menu hidden py-[30px] w-[300px] h-[693px] bg-white"
-      >
-        <button
-          class="closeBtn cursor-pointer absolute left-[10px] top-[10px] border border-solid border-[rgba(0,0,0,0)]"
+              href="https://mftght.com/"
+              title="مجتمع فنی تهران نمایندگی قیطریه"
+              ><img
+                class="w-[106px] h-[70px] max-[849px]:mx-auto max-w-[116px] max-h-[77px] block w-auto ml-[0.016px] cursor-pointer"
+                src="images/logo.png"
+                alt="logo"
+            /></a>
+            <!--Basket Icon-->
+            <div class="flex flex-row flex-nowrap justify-center align-center">
+              <a
+                class="inline-block mx-[0.12em] min-w-[2.5em] px-[0.6em] ml-[1.536px] border border-solid border-[rgb(192,192,192)] rounded-full w-[32px] h-[32px] max-w-[32px] max-h-[32px] max-w-full hover:bg-[#a89809] cursor-pointer"
+                href="https://mftght.com/cart/"
+                title="اطلاعات دوره"
+              >
+                <img
+                  class="w-[30px] h-[30px] text-center"
+                  src="images/basket.svg"
+                  alt="basket-img"
+                />
+              </a>
+            </div>
+          </ul>
+        </div>
+        <!--Sidebar Menu-->
+        <!--Default display:none;-->
+        <div
+          class="absolute z-1001 sidebar-menu hidden py-[30px] w-[300px] h-[693px] bg-white"
         >
-          X
-        </button>
-        <img
-          class="w-[140px] h-[92px] px-[15px] pb-[30px] flex justify-center align-center text-center inline-block h-auto max-w-full align-middle cursor-pointer leading-[25px] text-center"
-          href="https://mftght.com/"
-          src="images/logo-2-300x198.png"
-        />
-        <!--Sidebar ul -->
-        <ul class="sidebar-ul">
-          <li class="flex list-none">
-            <a class="flex" href="https://mftght.com/">مجتمع فنی تهران</a>
-          </li>
-          <li class="flex list-none">
-            <a class="flex" href="https://mftght.com/calendar">تقویم آموزشی</a>
-          </li>
-          <li class="flex">
-            <a href="https://mftght.com/departments">دپارتمان ها</a>
-          </li>
-          <li class="flex"><a href="#">آزمون چلی</a></li>
-          <li class="flex"><a href="#">امور دانش پذیران</a></li>
-          <li class="flex"><a href="#">وبلاگ</a></li>
-          <li class="flex"><a href="#">گالری تصاویر</a></li>
-          <li class="flex"><a href="#">اخبار</a></li>
-        </ul>
-      </div>
+          <button
+            class="closeBtn cursor-pointer absolute left-[10px] top-[10px] border border-solid border-[rgba(0,0,0,0)]"
+          >
+            X
+          </button>
+          <img
+            class="w-[140px] h-[92px] px-[15px] pb-[30px] flex justify-center align-center text-center inline-block h-auto max-w-full align-middle cursor-pointer leading-[25px] text-center"
+            href="https://mftght.com/"
+            src="images/logo-2-300x198.png"
+          />
+          <!--Sidebar ul -->
+          <ul class="sidebar-ul">
+            <li class="flex list-none">
+              <a class="flex" href="https://mftght.com/">مجتمع فنی تهران</a>
+            </li>
+            <li class="flex list-none">
+              <a class="flex" href="https://mftght.com/calendar"
+                >تقویم آموزشی</a
+              >
+            </li>
+            <li class="flex">
+              <a href="https://mftght.com/departments">دپارتمان ها</a>
+            </li>
+            <li class="flex"><a href="#">آزمون چلی</a></li>
+            <li class="flex"><a href="#">امور دانش پذیران</a></li>
+            <li class="flex"><a href="#">وبلاگ</a></li>
+            <li class="flex"><a href="#">گالری تصاویر</a></li>
+            <li class="flex"><a href="#">اخبار</a></li>
+          </ul>
+        </div>
+      </nav>
     </header>
 
     <script src="js/main.js"></script>
