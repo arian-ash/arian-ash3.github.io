@@ -8,7 +8,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="css/main.css" />
   </head>
-  <body class="font-[IRANYekanWeb(FaNum)] leading-[1.6]">
+  <body class="body font-[IRANYekanWeb(FaNum)] leading-[1.6]">
     <!--Header-->
     <header
       class="leading-[25.6px] bg-white py-0 px-[15px] w-full max-w-[1264px] mx-auto h-[70px] shadow-[0_4px_6px_-2px_rgba(0,0,0,0.15)]"
@@ -17,27 +17,27 @@
       <nav>
         <!--ul List-->
         <!--position:fixed;z-index:1001;-->
-        <div class="absolute z-1001 scroll-auto sidebar-menu hidden py-[30px] w-[300px] h-[693px] bg-white">
+        <div class="absolute z-1001 scroll-auto sidebar-menu hidden py-[30px] w-[300px] h-full bg-white">
         <button class="closeBtn text-[20px] cursor-pointer absolute left-[10px] top-[10px] border border-solid border-[rgba(0,0,0,0)]">X</button>
         <img
           class="w-[140px] h-[92px] px-[15px] pb-[30px] flex justify-center align-center text-center inline-block h-auto max-w-full align-middle cursor-pointer leading-[25px] text-center"
           href="https://mftght.com/"
           src="images/logo-2-300x198.png"
         />
-        <!--Sidebar ul -->
-        <ul class="sidebar-ul scroll-auto">
-          <li class="flex list-none">
+        <!--Right Sidebar ul -->
+        <ul class="sidebar-ul scroll-auto list-none">
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]">
             <a class="flex" href="https://mftght.com/">مجتمع فنی تهران</a>
           </li>
-          <li class="flex list-none">
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]">
             <a class="flex" href="https://mftght.com/calendar">تقویم آموزشی</a>
           </li>
-          <li class="flex"><a href="https://mftght.com/departments">دپارتمان ها</a></li>
-          <li class="flex"><a href="#">آزمون چلی</a></li>
-          <li class="flex"><a href="#">امور دانش پذیران</a></li>
-          <li class="flex"><a href="#">وبلاگ</a></li>
-          <li class="flex"><a href="#">گالری تصاویر</a></li>
-          <li class="flex"><a href="#">اخبار</a></li>
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]"><a href="https://mftght.com/departments">دپارتمان ها</a></li>
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]"><a href="#">آزمون چلی</a></li>
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]"><a href="#">امور دانش پذیران</a></li>
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]"><a href="#">وبلاگ</a></li>
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]"><a href="#">گالری تصاویر</a></li>
+          <li class="flex cursor-pointer text-[#666666D9] py-[10px] px-[20px]"><a href="#">اخبار</a></li>
         </ul>
       </div>
         <div
@@ -193,13 +193,20 @@
           </li>
           <!--Shopping Icon-->
           <div
-            class="shopping-div border border-solid border-[rgb(192,192,192)] rounded-full p-[10px] cursor-pointer hover:bg-[#A89809] transition-colors duration-300"
+            class="shoppingDiv border border-solid border-[rgb(192,192,192)] rounded-full p-[10px] cursor-pointer hover:bg-[#A89809] transition-colors duration-300"
           >
-            <div class="shopping-icon">
+            <div class="shoppingIcon">
               <img src="images/bag.svg" alt="shopping-icon" />
             </div>
           </div>
         </ul>
+        <!--Left Sidebar ul -->
+        <div class="[direction:ltr] flex flex-col leftSideBarMenu fixed top-[0px] left-[10px] absolute z-1000 scroll-auto py-[30px] w-[300px] h-auto bg-white">
+          <button class="leftCloseBtn text-[20px] cursor-pointer absolute top-[0px] border border-solid border-[rgba(0,0,0,0)]">X</button>
+          <p class="py-[15px]">اطلاعات دوره</p>
+          <img class="w-[20%]" src="images/basket.svg" />
+        </div>
+        
       </nav>
     </header>
     <!--End Of Header-->
