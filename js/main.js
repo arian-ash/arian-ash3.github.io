@@ -1,3 +1,4 @@
+//Header
 //Define and Save Right Sidebar button
 let sideBarButton = document.querySelector(".sidebar-icon");
 let sidebarUl = document.querySelector(".sidebar-menu");
@@ -15,3 +16,29 @@ closeBtn.addEventListener("click",function(){
 });
 
 //Define and Save left Sidebar Button (Shopping Sidebar)
+let leftSideBarCloseBtn = document.querySelector(".leftSideBarCloseBtn");
+let shoppingIcon = document.querySelector(".shoppingDiv");
+let leftSidebarMenu = document.querySelector(".leftSidebarMenu");
+function closeLeftSideBar(){
+    leftSidebarMenu.classList.remove("hidden");
+    body.style.backgroundColor = "#666161";
+};
+function openLeftSideBar(){
+    leftSidebarMenu.classList.add("hidden");
+    body.style.backgroundColor = "#FFFFFF";
+};
+
+shoppingIcon.addEventListener("click",function(){
+    closeLeftSideBar();
+});
+
+leftSideBarCloseBtn.addEventListener("click",function(){
+    openLeftSideBar();
+});
+
+document.addEventListener("click",function(event){
+    if(event.key === "Escape"){
+        closeLeftSideBar();
+    }
+});
+//End Of The Header
