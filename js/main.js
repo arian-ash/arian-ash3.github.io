@@ -45,3 +45,7 @@ document.addEventListener("keydown",function(event){
 });
 //End Of The Header...
 //Start of Main Section...
+
+//Auto Slider
+let sliderContainer = document.querySelector(".slider-container");
+let btnPrev = 
