@@ -1,5 +1,5 @@
-//Header
-//Define and Save Right Sidebar button
+//Header...
+//Define and Save Right Sidebar button...
 let sideBarButton = document.querySelector(".sidebar-icon");
 let sidebarUl = document.querySelector(".sidebar-menu");
 let closeBtn = document.querySelector(".closeBtn");
@@ -36,9 +36,12 @@ leftSideBarCloseBtn.addEventListener("click",function(){
     openLeftSideBar();
 });
 
-document.addEventListener("click",function(event){
+document.addEventListener("keydown",function(event){
     if(event.key === "Escape"){
-        closeLeftSideBar();
+        sidebarUl.classList.add("hidden");
+        leftSidebarMenu.classList.add("hidden");
+        body.style.backgroundColor = "#FFFFFF";
     }
 });
-//End Of The Header
+//End Of The Header...
+//Start of Main Section...
