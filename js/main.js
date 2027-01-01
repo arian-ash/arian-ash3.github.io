@@ -46,14 +46,34 @@ document.addEventListener("keydown", function (event) {
 //End Of The Header...
 //Start of Main Section...
 
-//Auto Slider
+//Auto Slider With Btns
 let sliderContainer = document.querySelector(".slider-container");
 let prevBtn = document.querySelector(".prevBtn");
 let nextBtn = document.querySelector(".nextBtn");
-let image = document.querySelector("image-slider-1");
-let activeImage = 0;
-let imageArray = document.querySelector(
-  "image-slider-1",
-  "image-slider-2",
-  "image-slider-3",
-);
+
+function nextImg(){
+  let images = sliderContainer.querySelectorAll("img");
+  sliderContainer.insertBefore(images[0], prevBtn);
+}
+
+function prevImg(){
+  let images = sliderContainer.querySelectorAll("img");
+  sliderContainer.prepend(images[images.length-1]);
+}
+
+let sliderTimer = setInterval(nextImg, 4000);
+
+function resetTimer(){
+  clearInterval(sliderTimer);
+  sliderTimer = setInterval(nextImg, 4000);
+}
+
+prevBtn.addEventListener("click",() => {
+  prevImg();
+  resetTimer();
+});
+
+nextBtn.addEventListener("click",function(){
+  nextImg();
+  resetTimer();
+});
